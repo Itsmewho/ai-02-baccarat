@@ -1,4 +1,4 @@
 - Beginner to expert
   - No DL or RL modules yet.
   - Used '\_foobar.json' for ordering purposes
-  - demi_god.py is build by Gemini 3.0 (Wondering if card counting and strategy works)
+  - Only did till intermediate as advanced will have pygame or some sorts...(This will come later in the ai-00 till 30 or something projects)
